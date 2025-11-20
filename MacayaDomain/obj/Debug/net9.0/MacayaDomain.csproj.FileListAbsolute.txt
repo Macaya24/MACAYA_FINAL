@@ -1,0 +1,11 @@
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\bin\Debug\net9.0\MacayaDomain.deps.json
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\bin\Debug\net9.0\MacayaDomain.dll
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\bin\Debug\net9.0\MacayaDomain.pdb
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\obj\Debug\net9.0\MacayaDomain.GeneratedMSBuildEditorConfig.editorconfig
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\obj\Debug\net9.0\MacayaDomain.AssemblyInfoInputs.cache
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\obj\Debug\net9.0\MacayaDomain.AssemblyInfo.cs
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\obj\Debug\net9.0\MacayaDomain.csproj.CoreCompileInputs.cache
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\obj\Debug\net9.0\MacayaDomain.dll
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\obj\Debug\net9.0\refint\MacayaDomain.dll
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\obj\Debug\net9.0\MacayaDomain.pdb
+D:\SajorDabase\MacayaIPT101Solution\MacayaDomain\obj\Debug\net9.0\ref\MacayaDomain.dll

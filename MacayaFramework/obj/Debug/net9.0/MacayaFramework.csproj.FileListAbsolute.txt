@@ -1,0 +1,17 @@
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\bin\Debug\net9.0\MacayaFramework.deps.json
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\bin\Debug\net9.0\MacayaFramework.runtimeconfig.json
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\bin\Debug\net9.0\MacayaFramework.dll
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\bin\Debug\net9.0\MacayaFramework.pdb
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\bin\Debug\net9.0\MacayaDomain.dll
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\bin\Debug\net9.0\MacayaDomain.pdb
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFramework.csproj.AssemblyReference.cache
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFramework.GeneratedMSBuildEditorConfig.editorconfig
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFramework.AssemblyInfoInputs.cache
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFramework.AssemblyInfo.cs
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFramework.csproj.CoreCompileInputs.cache
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFr.9BA3A687.Up2Date
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFramework.dll
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\refint\MacayaFramework.dll
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFramework.pdb
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\MacayaFramework.genruntimeconfig.cache
+D:\SajorDabase\MacayaIPT101Solution\MacayaFramework\obj\Debug\net9.0\ref\MacayaFramework.dll
